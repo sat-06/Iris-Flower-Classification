@@ -1,0 +1,63 @@
+.stApp {
+    background: linear-gradient(135deg, #0f172a, #2b1e63);
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+.premium-title {
+    text-align: center;
+    font-size: 48px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #ff4ecd, #7b5cff);
+    -webkit-bg-clip: text;
+    -webkit-text-fill-color: whitesmoke;
+}
+.premium-sub {
+    text-align: center;
+    font-size: 18px;
+    color: #cbd5e1;
+    margin-bottom: 40px;
+}
+.glass-card {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 30px;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+.stButton>button {
+    background: linear-gradient(90deg, #ff4ecd, #7b5cff);
+    color: white;
+    border-radius: 12px;
+    height: 3em;
+    width: 100%;
+    font-weight: 600;
+    border: none;
+    transition: 0.3s ease;
+}
+.stButton>button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(123, 92, 255, 0.7);
+}
+.glass-card {
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+    margin-bottom: 20px;
+}
+.card-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.result-box {
+    padding: 15px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+}
